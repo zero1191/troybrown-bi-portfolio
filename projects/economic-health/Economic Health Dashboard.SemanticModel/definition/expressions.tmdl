@@ -371,7 +371,7 @@ expression GDP =
 	annotation PBI_ResultType = Table
 
 /// API Key for FRED
-expression API_Key = "25da11622abc26ec314c4a7fb31ff960" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression API_Key = "" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: b49249bf-58d0-4b8f-b9b9-e142c9b6ac04
 
 	annotation PBI_NavigationStepName = Navigation
