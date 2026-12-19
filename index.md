@@ -159,7 +159,7 @@ I'm exploring fully remote senior BI developer and analytics consulting opportun
 - Data-informed decision-making at the leadership level
 - Analytics team mentorship and BI best-practice champions
 
-**Open to:** BI Developer · Analytics Consultant · Senior BI Analyst · Analytics Engineering · BI Lead
+**Open to:** Senior Power BI Developer · Senior BI Developer · Analytics Consultant · BI Lead
 
 ---
 
