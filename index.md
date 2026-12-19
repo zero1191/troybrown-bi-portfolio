@@ -20,11 +20,11 @@ My work sits at the intersection of **analytics engineering, data storytelling, 
 
 | Category | Tools & Technologies |
 |---|---|
-| **Visualization** | Power BI (DAX, Power Query, Report Server) |
-| **Data Engineering** | Alteryx Designer & Server, Databricks, Apache Spark |
-| **Databases & Query** | SQL Server, Spark SQL, Data Modeling, ETL Design |
+| **Visualization** | Power BI (DAX, Power Query, Report Server, Row-Level Security) |
+| **Data & Querying** | SQL, Databricks, Snowflake, Data Modeling |
+| **Automation** | Alteryx Designer & Server, Power Automate, Power Apps |
 | **Cloud** | Microsoft Azure (AZ-900 Certified) |
-| **Analytics** | Marketing Analytics, Financial Analytics, KPI Development |
+| **Analytics** | Marketing Analytics, Campaign Measurement, Financial Analytics |
 | **Collaboration** | Stakeholder Consulting, Cross-functional Teams, Mentoring |
 
 <br>
