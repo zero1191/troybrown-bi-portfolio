@@ -86,15 +86,12 @@ This report brings the key indicators of U.S. economic health into a single, alw
 
 ### Screenshot
 
-<!-- TODO: Save a screenshot of the Overview page to /assets/images/project2.png -->
 ![Project 1 Dashboard Screenshot](assets/images/project1.png)
 
 *Figure 1: Overview page showing the latest indicator readings with change vs. prior period, trend charts, and the dynamic economic health summary*
 
 ### 🔗 Interactive Report
 
-<!-- TODO: Replace the iframe src and link below with your Publish to Web URL.
-           Power BI Service → File → Embed Report → Publish to Web. -->
 
 <iframe
   title="Economic Health Dashboard"
@@ -133,17 +130,12 @@ This report provides a unified view of long‑term real estate trends across eve
 
 ### Screenshot
 
-<!-- TODO: Replace the src with your actual screenshot path.
-           Place images in an /assets/images/ folder in your repo. -->
 ![Project 2 Dashboard Screenshot](assets/images/project2.png)
 
-*Figure 1: Homepage of the report showing collapsible filter pane, custom tooltip, and dynamic drillthrough button*
+*Figure 2: Homepage of the report showing collapsible filter pane, custom tooltip, and dynamic drillthrough button*
 
 ### 🔗 Interactive Report
 
-<!-- TODO: Replace the iframe src with your Power BI Publish to Web embed URL.
-           Get it from: Power BI Service → File → Embed Report → Publish to Web.
-           Remove the HTML comment tags to activate the embed. -->
 
 <iframe
   title="Us Home Values"
@@ -160,7 +152,7 @@ This report provides a unified view of long‑term real estate trends across eve
 
 ## 🎯 Target Roles
 
-I'm exploring senior BI developer and analytics consulting opportunities focused on:
+I'm exploring fully remote senior BI developer and analytics consulting opportunities focused on:
 
 - Enterprise Power BI reporting strategy and governance
 - Scalable self-service analytics platforms for business users
