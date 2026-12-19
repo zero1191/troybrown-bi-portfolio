@@ -175,7 +175,8 @@ I'm exploring senior BI developer and analytics consulting opportunities focused
 
 | Certification | Issuer | Issued |
 |---|---|---|
+| Microsoft Certified: Power BI Data Analyst Associate (PL-300) | Microsoft | December 2026 |
 | Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | August 2026 |
 
 ---
-*Last updated: September 2026*
+*Last updated: December 2026*
